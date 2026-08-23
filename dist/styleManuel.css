@@ -365,3 +365,99 @@ b{
   color: #FFDB5E;
   font-weight: 700;
 }
+
+.animate-man-mouth {
+  animation: manMouth 7s step-end infinite;
+}
+.animate-woman-mouth {
+  animation: womanMouth 11s step-end infinite;
+}
+
+.animate-man-mouth-opposite {
+  animation: manMouth-opposite 7s step-end infinite;
+}
+
+.animate-woman-mouth-opposite {
+  animation: womanMouth-opposite 11s step-end infinite;
+}
+
+.animate-man-sound {
+  animation: manSound 7s ease-out infinite;
+}
+.animate-woman-sound {
+  animation: womanSound 11s ease-out infinite;
+}
+
+@keyframes manMouth {
+  0% { opacity: 1; }
+  5% { opacity: 0; }
+  10% { opacity: 1; }
+  15% { opacity: 0; }
+  20% { opacity: 1; }
+  26% { opacity: 0; }
+  31% { opacity: 1; }
+  36% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+@keyframes manMouth-opposite {
+  0% { opacity: 0; }
+  5% { opacity: 1; }
+  10% { opacity: 0; }
+  15% { opacity: 1; }
+  20% { opacity: 0; }
+  26% { opacity: 1; }
+  31% { opacity: 0; }
+  36% { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+@keyframes womanMouth {
+  0% { opacity: 1; }
+  4% { opacity: 0; }
+  8% { opacity: 1; }
+  12% { opacity: 0; }
+  16% { opacity: 1; }
+  20% { opacity: 0; }
+  24% { opacity: 1; }
+  28% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+@keyframes womanMouth-opposite {
+  0% { opacity: 0; }
+  4% { opacity: 1; }
+  8% { opacity: 0; }
+  12% { opacity: 1; }
+  16% { opacity: 0; }
+  20% { opacity: 1; }
+  24% { opacity: 0; }
+  28% { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+@keyframes manSound {
+  0% { transform: translate(0, -50%); opacity: 0; }
+  2% { opacity: 1; }
+  17% { transform: translate(45px, -50%); opacity: 0; }
+  17.1% { transform: translate(0, -50%); opacity: 0; }
+
+  18% { transform: translate(0, -50%); opacity: 0; }
+  20% { opacity: 1; }
+  36% { transform: translate(45px, -50%); opacity: 0; }
+  
+  36.1%, 100% { transform: translate(0, -50%); opacity: 0; }
+}
+
+@keyframes womanSound {
+  0% { transform: translate(0, -50%); opacity: 0; }
+  1.5% { opacity: 1; }
+  13% { transform: translate(-45px, -50%); opacity: 0; }
+  13.1% { transform: translate(0, -50%); opacity: 0; }
+
+  14% { transform: translate(0, -50%); opacity: 0; }
+  15.5% { opacity: 1; }
+  28% { transform: translate(-45px, -50%); opacity: 0; }
+
+  28.1%, 100% { transform: translate(0, -50%); opacity: 0; }
+}
